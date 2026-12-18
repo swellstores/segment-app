@@ -1,7 +1,6 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Segment",
-  "description": "Send store events to Segment as track calls.",
   "actions": [
     {
       "id": "test_connection",
@@ -17,14 +16,13 @@
       "label": "Segment write key",
       "type": "secret",
       "required": true,
-      "description": "Find and enter the write key from your Segment account (Connections \u2192 Sources \u2192 your source \u2192 Settings \u2192 API Keys)."
+      "description": "In Segment \u2192 Connections \u2192 Sources \u2192 your source \u2192 Settings \u2192 API Keys"
     },
     {
       "id": "region",
       "label": "Segment region",
       "type": "select",
       "default": "us",
-      "description": "Region of your Segment workspace.",
       "options": [
         {
           "value": "us",
@@ -41,13 +39,12 @@
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turn off to pause sending events without losing your configuration."
+      "default": true
     },
     {
       "type": "field_group",
       "label": "Events",
-      "description": "Select the store events to send to Segment. Nothing is sent until at least one event is selected.",
+      "description": "Nothing is sent until you check at least one event.",
       "fields": [
         {
           "id": "events_account",
