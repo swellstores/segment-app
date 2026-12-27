@@ -31,10 +31,10 @@
 			"image_src": "assets/images/3-setup.png"
 		},
 		{
-			"id": "switch-from-built-in",
-			"title": "Switch from the built-in integration",
-			"description": "Install the app and turn off the built-in integration in one step. Events keep the same names and data.",
-			"image_src": "assets/images/4-switch-from-built-in.png"
+			"id": "no-duplicates",
+			"title": "Retries aren't counted twice",
+			"description": "Each event keeps its Swell ID as Segment's message ID, so Segment drops a repeat that arrives within 24 hours.",
+			"image_src": "assets/images/4-no-duplicates.png"
 		}
 	]
 }
